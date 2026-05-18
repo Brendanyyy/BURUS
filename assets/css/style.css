@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #222;
+    font-family: 'Montserrat', sans-serif;
+    color: #2d2d35;
+}
+
+.page {
+    width: 96%;
+    margin: 25px auto;
+    background: #fbfbfc;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+/* HEADER */
+
+.header {
+    height: 110px;
+    padding: 0 55px;
+    display: grid;
+    grid-template-columns: 260px 1fr 310px 40px;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo,
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 10px;
+    color: #151b32;
+}
+
+.logo-icon {
+    color: #0867ff;
+    font-size: 38px;
+    transform: rotate(20deg);
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #11172c;
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 6px;
+}
+
+.separator {
+    width: 2px;
+    height: 38px;
+    background: #2f6df2;
+}
+
+.header-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.header-buttons a {
+    text-decoration: none;
+    width: 150px;
+    height: 38px;
+    border-radius: 25px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.login-top {
+    background: #3f79ea;
+    color: white;
+    box-shadow: 0 10px 18px rgba(63, 121, 234, 0.25);
+}
+
+.signup-top {
+    background: white;
+    color: #10172f;
+    border: 1px solid #b8c7df;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* LOGIN */
+
+.main-content {
+    min-height: 850px;
+    display: flex;
+    justify-content: center;
+    padding-top: 90px;
+}
+
+.login-box {
+    width: 435px;
+}
+
+.login-box h1 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 38px;
+}
+
+.social-btn {
+    width: 100%;
+    height: 48px;
+    border-radius: 30px;
+    border: 1.5px solid #626262;
+    background: white;
+    margin-bottom: 13px;
+    font-size: 15px;
+    color: #555;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-btn:hover {
+    border-color: #3f79ea;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.facebook span {
+    background: #1877f2;
+    color: white;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.google span {
+    color: #4285f4;
+    font-weight: 800;
+}
+
+.apple span {
+    color: #333;
+    font-size: 18px;
+}
+
+.divider {
+    margin: 38px 0;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 17px;
+}
+
+.divider span {
+    height: 1px;
+    background: #d5d5d8;
+}
+
+.divider p {
+    color: #666;
+    font-size: 16px;
+}
+
+.message {
+    background: #eef5ff;
+    color: #1b55ad;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+form label {
+    font-size: 12px;
+    color: #777;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #d3d5db;
+    border-radius: 8px;
+    margin-top: 8px;
+    padding: 0 12px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #3f79ea;
+    box-shadow: 0 0 0 4px rgba(63, 121, 234, 0.12);
+}
+
+.password-row {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.password-row button {
+    border: none;
+    background: transparent;
+    color: #777;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    margin-top: 8px;
+    color: #222;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.remember {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 20px;
+    color: #444;
+}
+
+.remember input {
+    accent-color: #111;
+}
+
+.login-main {
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    border: 1.5px solid #070717;
+    background: #3f79ea;
+    color: white;
+    margin-top: 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-main:hover {
+    box-shadow: 0 10px 18px rgba(63, 121, 234, 0.25);
+}
+
+.register-section {
+    margin-top: 38px;
+    padding-top: 36px;
+    border-top: 1px solid #d5d5d8;
+    text-align: center;
+}
+
+.register-section h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.register-btn {
+    display: grid;
+    place-items: center;
+    height: 48px;
+    border-radius: 30px;
+    border: 1.5px solid #333;
+    text-decoration: none;
+    color: #222;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.footer {
+    position: relative;
+    background: #000;
+    color: white;
+    padding: 90px 120px 30px;
+}
+
+.footer-slant {
+    position: absolute;
+    top: -60px;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(176deg, transparent 0 48%, #08075f 49% 58%, #000 59%);
+}
+
+.footer-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 100px;
+}
+
+.footer-logo {
+    color: #0867ff;
+    font-size: 30px;
+}
+
+.footer-brand p {
+    margin-top: 35px;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+
+.subscribe-form {
+    width: 250px;
+    display: flex;
+    border-bottom: 1px solid #333;
+}
+
+.subscribe-form input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px 0;
+    outline: none;
+    color: white;
+}
+
+.subscribe-form button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: #08075f;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 25px;
+}
+
+.cards span {
+    background: white;
+    color: #1a1a40;
+    font-size: 8px;
+    font-weight: 700;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 0.9fr 0.8fr;
+    gap: 50px;
+}
+
+.footer-links h3 {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    display: block;
+    color: #888;
+    text-decoration: none;
+    font-size: 11px;
+    line-height: 2.2;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    color: #555;
+    font-size: 11px;
+    margin-top: 75px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .header {
+        grid-template-columns: 1fr auto;
+        height: auto;
+        padding: 30px;
+    }
+
+    .nav,
+    .header-buttons {
+        display: none;
+    }
+
+    .nav.active,
+    .header-buttons.active {
+        display: flex;
+        grid-column: 1 / -1;
+    }
+
+    .nav.active {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .nav.active .separator {
+        display: none;
+    }
+
+    .header-buttons.active {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .footer {
+        padding: 80px 45px 30px;
+    }
+
+    .footer-content,
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .page {
+        width: 100%;
+        margin: 0;
+    }
+
+    .logo {
+        font-size: 24px;
+        letter-spacing: 7px;
+    }
+
+    .main-content {
+        padding: 55px 18px 100px;
+        min-height: auto;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+
+    .footer-content,
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 70px 25px 30px;
+    }
+
+    .subscribe-form {
+        width: 100%;
+    }
+}
